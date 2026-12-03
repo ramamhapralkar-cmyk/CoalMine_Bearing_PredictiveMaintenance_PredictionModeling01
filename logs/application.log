@@ -1,10 +1,6 @@
-2026-11-26 19:04:06 | INFO     | src.data_ingestion:data_ingestion:7 | Data ingestion started....
-2026-11-26 19:04:06 | INFO     | src.data_ingestion:data_ingestion:26 | Data ingestion completed successfully with {df.shape}
-2026-11-26 19:04:40 | INFO     | src.data_ingestion:data_ingestion:7 | Data ingestion started....
-2026-11-26 19:04:40 | INFO     | src.data_ingestion:data_ingestion:26 | Data ingestion completed successfully with (50000, 30)
-2026-11-26 19:06:09 | INFO     | src.data_ingestion:data_ingestion:7 | Data ingestion started....
-2026-11-26 19:06:09 | INFO     | src.data_ingestion:data_ingestion:26 | Data ingestion completed successfully with (50000, 30)
-2026-11-26 19:06:09 | INFO     | src.data_ingestion:data_ingestion:27 | Dataset columns: Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+2026-12-03 18:38:59 | INFO     | src.data_ingestion:data_ingestion:6 | Data Ingestion Started
+2026-12-03 18:38:59 | INFO     | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed with (50000, 30)
+2026-12-03 18:38:59 | INFO     | src.data_ingestion:data_ingestion:24 | Dataset Columns: Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
        'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
        'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
        'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
@@ -14,61 +10,9 @@
        'last_maintenance_hours', 'previous_failure_count',
        'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
       dtype='str')
-2026-11-30 19:04:40 | INFO     | src.data_ingestion:data_ingestion:6 | Data Ingestion Started
-2026-11-30 19:04:40 | ERROR    | src.data_ingestion:data_ingestion:29 | Exception Occurs....[Errno 2] No such file or directory: 'C:\\CoalMine_Bearing_PredictiveMaintenance_PredictionModel\\data\\raw\\preventative_maintainance_dataset.csv'
-Traceback (most recent call last):
-  File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\main.py", line 17, in <module>
-    main()
-  File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\main.py", line 8, in main
-    df = data_ingestion()
-> File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\src\data_ingestion.py", line 22, in data_ingestion
-    df = pd.read_csv(r"C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModel\data\raw\preventative_maintainance_dataset.csv")
-  File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\.venv\Lib\site-packages\pandas\io\parsers\readers.py", line 1866, in read_csv
-    return _read(filepath_or_buffer, kwds)
-  File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\.venv\Lib\site-packages\pandas\io\parsers\readers.py", line 423, in _read
-    parser = TextFileReader(filepath_or_buffer, **kwds)
-  File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\.venv\Lib\site-packages\pandas\io\parsers\readers.py", line 2721, in __init__
-    self._engine = self._make_engine(f, self.engine)
-  File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\.venv\Lib\site-packages\pandas\io\parsers\readers.py", line 2988, in _make_engine
-    self.handles = get_handle(
-  File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\.venv\Lib\site-packages\pandas\io\common.py", line 954, in get_handle
-    handle = open(handle, ioargs.mode)
-FileNotFoundError: [Errno 2] No such file or directory: 'C:\\CoalMine_Bearing_PredictiveMaintenance_PredictionModel\\data\\raw\\preventative_maintainance_dataset.csv'
-2026-11-30 19:05:12 | INFO     | src.data_ingestion:data_ingestion:6 | Data Ingestion Started
-2026-11-30 19:05:12 | ERROR    | src.data_ingestion:data_ingestion:29 | Exception Occurs....[Errno 2] No such file or directory: 'C:\\CoalMine_Bearing_PredictiveMaintenance_PredictionModel\\data\\raw\\preventative_maintainance_dataset.csv'
-Traceback (most recent call last):
-  File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\main.py", line 17, in <module>
-    main()
-  File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\main.py", line 8, in main
-    df = data_ingestion()
-> File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\src\data_ingestion.py", line 22, in data_ingestion
-    df = pd.read_csv(r"C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModel\data\raw\preventative_maintainance_dataset.csv")
-  File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\.venv\Lib\site-packages\pandas\io\parsers\readers.py", line 1866, in read_csv
-    return _read(filepath_or_buffer, kwds)
-  File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\.venv\Lib\site-packages\pandas\io\parsers\readers.py", line 423, in _read
-    parser = TextFileReader(filepath_or_buffer, **kwds)
-  File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\.venv\Lib\site-packages\pandas\io\parsers\readers.py", line 2721, in __init__
-    self._engine = self._make_engine(f, self.engine)
-  File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\.venv\Lib\site-packages\pandas\io\parsers\readers.py", line 2988, in _make_engine
-    self.handles = get_handle(
-  File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\.venv\Lib\site-packages\pandas\io\common.py", line 954, in get_handle
-    handle = open(handle, ioargs.mode)
-FileNotFoundError: [Errno 2] No such file or directory: 'C:\\CoalMine_Bearing_PredictiveMaintenance_PredictionModel\\data\\raw\\preventative_maintainance_dataset.csv'
-2026-11-30 19:09:02 | INFO     | src.data_ingestion:data_ingestion:6 | Data Ingestion Started
-2026-11-30 19:09:02 | INFO     | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed with (50000, 30)
-2026-11-30 19:09:02 | INFO     | src.data_ingestion:data_ingestion:24 | Dataset Columns: Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
-       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
-       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
-       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
-       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
-       'dust_concentration', 'moisture_level', 'operating_hours',
-       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
-       'last_maintenance_hours', 'previous_failure_count',
-       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
-      dtype='str')
-2026-11-30 19:09:02 | INFO     | src.data_preprocessing:data_prepreprocessing:15 | The Data Preprocessing Started......
-2026-11-30 19:09:02 | INFO     | src.data_preprocessing:data_prepreprocessing:19 | After dropping duplicated values : (50000, 30)
-2026-11-30 19:09:02 | INFO     | src.data_preprocessing:data_prepreprocessing:31 | Independent columns (X): Index(['vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+2026-12-03 18:38:59 | INFO     | src.data_preprocessing:data_preprocessing:11 | The Data Preprocessing Started......
+2026-12-03 18:38:59 | INFO     | src.data_preprocessing:data_preprocessing:14 | After dropping duplicated values : (50000, 30)
+2026-12-03 18:38:59 | INFO     | src.data_preprocessing:data_preprocessing:24 | Independent Columns (X): Index(['vibration_rms', 'vibration_peak', 'vibration_kurtosis',
        'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
        'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
        'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
@@ -77,83 +21,8 @@ FileNotFoundError: [Errno 2] No such file or directory: 'C:\\CoalMine_Bearing_Pr
        'last_maintenance_hours', 'previous_failure_count',
        'seal_condition_score', 'bearing_age_months'],
       dtype='str')
-2026-11-30 19:09:02 | INFO     | src.data_preprocessing:data_prepreprocessing:32 | Dependent column (y): failure_within_7_days
-2026-11-30 19:09:02 | INFO     | src.data_preprocessing:data_prepreprocessing:40 | Train Data Shape: (35000, 24) | Test Data Shape: (15000, 24)
-2026-11-30 19:09:02 | ERROR    | src.data_preprocessing:data_prepreprocessing:85 | Exception occurs KNNImputer.__init__() got an unexpected keyword argument 'strategy'
-Traceback (most recent call last):
-  File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\main.py", line 17, in <module>
-    main()
-  File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\main.py", line 11, in main
-    X_train_resample,X_test_transform,y_train_resample,y_test = data_prepreprocessing(df)
-> File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\src\data_preprocessing.py", line 49, in data_prepreprocessing
-    numerical_pipeline = Pipeline([('Imputation', KNNImputer(strategy = 'median')),
-TypeError: KNNImputer.__init__() got an unexpected keyword argument 'strategy'
-2026-11-30 19:11:19 | INFO     | src.data_ingestion:data_ingestion:6 | Data Ingestion Started
-2026-11-30 19:11:20 | INFO     | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed with (50000, 30)
-2026-11-30 19:11:20 | INFO     | src.data_ingestion:data_ingestion:24 | Dataset Columns: Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
-       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
-       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
-       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
-       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
-       'dust_concentration', 'moisture_level', 'operating_hours',
-       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
-       'last_maintenance_hours', 'previous_failure_count',
-       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
-      dtype='str')
-2026-11-30 19:11:20 | INFO     | src.data_preprocessing:data_prepreprocessing:15 | The Data Preprocessing Started......
-2026-11-30 19:11:20 | INFO     | src.data_preprocessing:data_prepreprocessing:19 | After dropping duplicated values : (50000, 30)
-2026-11-30 19:11:20 | INFO     | src.data_preprocessing:data_prepreprocessing:31 | Independent columns (X): Index(['vibration_rms', 'vibration_peak', 'vibration_kurtosis',
-       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
-       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
-       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
-       'dust_concentration', 'moisture_level', 'operating_hours',
-       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
-       'last_maintenance_hours', 'previous_failure_count',
-       'seal_condition_score', 'bearing_age_months'],
-      dtype='str')
-2026-11-30 19:11:20 | INFO     | src.data_preprocessing:data_prepreprocessing:32 | Dependent column (y): failure_within_7_days
-2026-11-30 19:11:20 | INFO     | src.data_preprocessing:data_prepreprocessing:40 | Train Data Shape: (35000, 24) | Test Data Shape: (15000, 24)
-2026-11-30 19:11:20 | ERROR    | src.data_preprocessing:data_prepreprocessing:85 | Exception occurs KNNImputer.__init__() got an unexpected keyword argument 'strategy'
-Traceback (most recent call last):
-  File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\main.py", line 17, in <module>
-    main()
-  File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\main.py", line 11, in main
-    X_train_resample,X_test_transform,y_train_resample,y_test = data_prepreprocessing(df)
-> File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\src\data_preprocessing.py", line 49, in data_prepreprocessing
-    numerical_pipeline = Pipeline([('Imputation', KNNImputer(strategy = 'median')),
-TypeError: KNNImputer.__init__() got an unexpected keyword argument 'strategy'
-2026-11-30 19:12:54 | INFO     | src.data_ingestion:data_ingestion:6 | Data Ingestion Started
-2026-11-30 19:12:54 | INFO     | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed with (50000, 30)
-2026-11-30 19:12:54 | INFO     | src.data_ingestion:data_ingestion:24 | Dataset Columns: Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
-       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
-       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
-       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
-       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
-       'dust_concentration', 'moisture_level', 'operating_hours',
-       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
-       'last_maintenance_hours', 'previous_failure_count',
-       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
-      dtype='str')
-2026-11-30 19:12:54 | INFO     | src.data_preprocessing:data_prepreprocessing:15 | The Data Preprocessing Started......
-2026-11-30 19:12:54 | INFO     | src.data_preprocessing:data_prepreprocessing:19 | After dropping duplicated values : (50000, 30)
-2026-11-30 19:12:54 | INFO     | src.data_preprocessing:data_prepreprocessing:31 | Independent columns (X): Index(['vibration_rms', 'vibration_peak', 'vibration_kurtosis',
-       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
-       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
-       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
-       'dust_concentration', 'moisture_level', 'operating_hours',
-       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
-       'last_maintenance_hours', 'previous_failure_count',
-       'seal_condition_score', 'bearing_age_months'],
-      dtype='str')
-2026-11-30 19:12:54 | INFO     | src.data_preprocessing:data_prepreprocessing:32 | Dependent column (y): failure_within_7_days
-2026-11-30 19:12:54 | INFO     | src.data_preprocessing:data_prepreprocessing:40 | Train Data Shape: (35000, 24) | Test Data Shape: (15000, 24)
-2026-11-30 19:12:54 | INFO     | src.data_preprocessing:data_prepreprocessing:72 |  Transform Train Data Shape: (35000, 24) |Transform Test Data Shape: (15000, 24)
-2026-11-30 19:12:54 | ERROR    | src.data_preprocessing:data_prepreprocessing:85 | Exception occurs cannot access local variable 'X_train_resample' where it is not associated with a value
-Traceback (most recent call last):
-  File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\main.py", line 17, in <module>
-    main()
-  File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\main.py", line 11, in main
-    X_train_resample,X_test_transform,y_train_resample,y_test = data_prepreprocessing(df)
-> File "C:\CoalMine_Bearing_PredictiveMaintenance_PredictionModeling01\src\data_preprocessing.py", line 76, in data_prepreprocessing
-    X_train_resample,y_train_resample = sm.fit_resample(X_train_resample,y_train_resample)
-UnboundLocalError: cannot access local variable 'X_train_resample' where it is not associated with a value
+2026-12-03 18:38:59 | INFO     | src.data_preprocessing:data_preprocessing:25 | Target Column (y): failure_within_7_days
+2026-12-03 18:38:59 | INFO     | src.data_preprocessing:data_preprocessing:33 | Train Data Shape: (35000, 24) | Test Data Shape: (15000, 24)
+2026-12-03 18:39:00 | INFO     | src.data_preprocessing:data_preprocessing:55 | Transform Train Data Shape: (35000, 24) | Transform Test Data Shape: (15000, 24)
+2026-12-03 18:39:00 | INFO     | src.data_preprocessing:data_preprocessing:61 | Before Resample y_train: (35000,) | After Resample y_train: (65760,)
+2026-12-03 18:39:00 | INFO     | src.data_preprocessing:data_preprocessing:64 | The Data Preprocessing Completed Successfully .....
