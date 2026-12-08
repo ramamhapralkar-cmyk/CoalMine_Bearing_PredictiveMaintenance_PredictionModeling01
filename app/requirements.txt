@@ -1,0 +1,11 @@
+
+streamlit
+fastapi
+uvicorn[standard]
+pydantic
+pandas
+numpy
+requests
+python-multipart
+scikit-learn
+flaml
