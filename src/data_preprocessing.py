@@ -5,6 +5,20 @@ from sklearn.compose import ColumnTransformer
 from imblearn.over_sampling import SMOTE 
 from sklearn.impute import SimpleImputer,KNNImputer 
 from src.logger import logger 
+from pathlib import Path
+import pickle
+
+#Define Path_lib
+path_lib = Path(__file__).parent.parent
+
+#Define path for logs and models
+path_logs = path_lib/"logs"
+path_models = path_lib/"models"
+
+#If folder not exist then create folder
+path_logs.mkdir(parents = True, exist_ok = True)
+path_models.mkdir(parents = True, exist_ok = True)
+
 
 def data_preprocessing(df):
     try:
@@ -51,6 +65,11 @@ def data_preprocessing(df):
         # Step9: Use transformer on train and test data 
         X_train_transform = transformer.fit_transform(X_train) # Seen Data
         X_test_transform = transformer.transform(X_test)       # Unseen Data
+        
+        #Save the transformer object using pickle file
+        transformer_path = path_models/"transformer.pkl"
+        with open(transformer_path, 'wb') as f:
+            pickle.dump(transformer, f)
         
         logger.info(f'Transform Train Data Shape: {X_train_transform.shape} | Transform Test Data Shape: {X_test_transform.shape}')
 
