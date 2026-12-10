@@ -1,4 +1,7 @@
 # CoalMine_Bearing_PredictiveMaintenance_PredictionModeling
+<img width="1787" height="544" alt="Gemini_Generated_Image_ezomj4ezomj4ezom" src="https://github.com/user-attachments/assets/8b2c37d7-ab10-40f8-a8f3-ed50d6de6f39" />
+
+
 
 ## Overview
 
